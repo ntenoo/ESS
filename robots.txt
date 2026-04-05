@@ -1,0 +1,26 @@
+User-agent: Google
+Disallow:
+Allow: /
+
+User-agent: Googlebot-Image
+Disallow:
+Allow: /
+
+User-agent: Googlebot-Image
+Disallow:
+Allow: /
+
+User-agent: Googlebot
+Disallow:
+Allow: /
+
+User-agent: Yahoo
+Disallow:
+Allow: /
+
+User-agent: Mediapartners-Google
+Disallow:
+Allow: /
+
+User-agent: *
+Disallow: /
